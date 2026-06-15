@@ -63,7 +63,7 @@ For more testimonials, see [my LinkedIn](https://www.linkedin.com/in/zelwood/det
 ## Portfolio sections
 
 - [Tech writing](#tech-writing)  
-- [Content marketing](#content-marketing)
+- [Marketing](#marketing-and-pr)
 - [Video work](#instructional-videos)
 - [Coding/scripting experience](#coding-and-scripting-experience)
 - [Print/ebook books](#book-projects)
