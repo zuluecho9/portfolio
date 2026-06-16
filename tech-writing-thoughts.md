@@ -30,7 +30,7 @@ I think these are important points because they help us see what really matters 
 Some thoughts of mine on docs philosophy: 
 * [Idea for measuring docs success using tech-support tags and tracking](https://www.linkedin.com/posts/zelwood_there-is-no-great-method-for-measuring-the-activity-7460694978927968257-VDnQ)
 * [The common but rarely discussed problem of overdocumentation](https://www.linkedin.com/posts/zelwood_too-little-documentation-can-be-a-problem-ugcPost-7417982382219169792-RV3R)
-* [Why the question "which docs sites do you like" is a harder question than it may seem](https://www.linkedin.com/posts/zelwood_in-an-end-stage-in-person-interview-for-a-share-7453112008251432960-wOE1)
+* [Why the question "which docs sites do you like?" is a harder question than it may seem](https://www.linkedin.com/posts/zelwood_in-an-end-stage-in-person-interview-for-a-share-7453112008251432960-wOE1)
 * Tips for tech-writing (and adjacent) job searches:
   * [Ideas for varying search terms and job sites](https://www.linkedin.com/posts/zelwood_some-ideas-for-those-seeking-jobs-in-software-activity-7466123657052913664-s7UY)
   * [Examples of my job applications](https://www.linkedin.com/posts/zelwood_if-youre-a-tech-writer-looking-for-work-activity-7447300315516841984-HY53) including resumes and cover letters 
