@@ -17,6 +17,8 @@ Content marketing examples:
 * [Spire Global](#spire-global)
 * [Datadog](#datadog)
 * [New Relic](#new-relic)
+* [Dradis](#dradis) (security)
+* [Auvik](#auvik)
 
 ### Hydrolix 
 
@@ -43,9 +45,11 @@ Here are a few of the resources I created for Spire:
 
 ### Datadog
 
-One of my first writing roles in the software arena was in 2015, working on blog posts for the observability company Datadog. Here's one example that is still online (the others seem to have been deleted): 
+One of my first writing roles in the software space was writing blog posts for the observability company Datadog. Here are three examples (out of roughly six total pieces): 
 
 * A [ServiceNow integration blog post](https://www.datadoghq.com/blog/create-servicenow-tickets-from-datadog)
+* A [Supervisor integration blog post](https://www.datadoghq.com/blog/supervisor-monitors-your-processes-datadog-monitors-supervisor)
+* A [Microsoft integration blog post](https://www.datadoghq.com/blog/monitor-windows-app-metrics-and-events-with-datadogs-wmi-and-microsoft-event-viewer-integrations)
 
 ### New Relic
 
@@ -53,6 +57,15 @@ I was a Lead Technical Writer at the full-stack observability company New Relic.
 
 * [Understanding your telemetry data](tech-writing-examples.md#example-3-new-relic-implementation-guide)
 * [An implementation guide](tech-writing-examples.md#example-3-new-relic-implementation-guide), explaining how to set up New Relic
+
+### Dradis
+
+I wrote several pieces for Dradis, a security platform that helps companies manage pen-testing. [Here's a blog post](https://dradis.com/academy/industry/consulting/rising-above-the-noise/standardization-and-creativity.html) I wrote in 2015. 
+
+### Auvik
+
+I wrote several pieces for Auvik, a cloud-based network management product. [Here's a white paper I wrote](https://www.auvik.com/wp-content/themes/auvik/downloads/Auvik-Networks-System-Security.pdf) in 2015. 
+
 
 ## Advertising
 
