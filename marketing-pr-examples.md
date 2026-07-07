@@ -5,7 +5,7 @@ I'm Zach Elwood. For my [portfolio](/portfolio), these are some examples of my e
 
 ## Public storytelling, PR, and social media work
 
-I've worked on many endeavors related to public relations, media outreach and pitching, thought leadership, and social media strategy. [See examples of this kind of work](https://docs.google.com/document/d/1XO_SVIqNLWkTGGYUrWC71VCKqhD5g1dCv4uc4ApSypA/edit?usp=sharing). 
+I've worked on quite a few endeavors involving public relations, thought leadership, social media strategy, and media outreach. [See examples of this kind of work](https://docs.google.com/document/d/1XO_SVIqNLWkTGGYUrWC71VCKqhD5g1dCv4uc4ApSypA/edit?usp=sharing). 
 
 ## Content marketing examples 
 
@@ -69,4 +69,6 @@ I wrote several pieces for Auvik, a cloud-based network management product. [Her
 
 ## Advertising
 
-For my own personal projects, and for a few formal roles, I've managed and run many ads across many online platforms, including Amazon, Google, YouTube, Instagram, Twitter/X, Facebook, and more. 
+I used to be a commercial video producer. I graduated with a Video/Film BFA from Savannah College of Art and Design in 2001. For two years during and after college, I was a Director/Producer for Comcast Cable in Savannah, Georgia, writing, shooting, and editing regional commercials. Between 2005-2006, I worked in several roles on some big-budget movies in Albuquerque, New Mexico, mostly in assistant capacities (e.g., production office, locations scouting, extras casting). In 2007, I worked for 1.5 years as a Producer for a company called Engaging Media in Portland, Oregon, creating short-to-long-form web commercials for regional businesses. 
+
+For my own personal projects and for some formal roles, I've done a lot of online content marketing and [social media promotion](https://docs.google.com/document/d/1XO_SVIqNLWkTGGYUrWC71VCKqhD5g1dCv4uc4ApSypA/edit?usp=sharing). I've managed and run many ads on many online platforms, including Amazon, Google, YouTube, Instagram, Twitter/X, Facebook, and more. 
