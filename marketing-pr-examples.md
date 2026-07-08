@@ -22,12 +22,19 @@ Content marketing examples:
 
 ### Hydrolix 
 
-Hydrolix is a streaming data-lake solution designed for log storage and analytics. In 2025, I wrote several blog posts for them aimed at gathering more leads from companies with high-volume logs. This included a focus on the security-related benefits of long-term log storage and analysis. This work involved me working side-by-side with marketing team members to arrive at optimal SEO approaches for titles and keywords.
+In 2025, I wrote three marketing pieces for the tech company Hydrolix, which specializes in storage for extremely high-volume and high-velocity log data. This product is aimed at companies that produce huge amounts of logs (e.g., media-streaming companies). 
 
-Hydrolix pieces I wrote:
+My work on these Hydrolix projects involved: 
+* Working closely with their marketing team to decide on the topic and title, based on frequently-searched-for problems and questions. 
+* Researching the domain, including researching how the target audience was talking about these challenges in Reddit threads and other real-world conversations. I think it’s important to try to get a sense of the language one’s audience is actually using to describe the domain. This not only helps with search engine results, but helps you sound more credible and knowledgeable, which is of the utmost importance when writing for technically savvy audiences. 
+* Thinking through how to make these actually thoughtful and helpful. I think many marketing pieces fail due to being overly promotional and driving people away; I think it’s important to make something that actually helps people, and sometimes that will require saying things that can seem rather anti-promotional (e.g., pointing out when one’s product may not be the best choice for a specific task). The credibility and trust you establish by being honest and genuinely helpful will be much more valuable than any short-term benefit derived from focusing solely on promotion. 
 
-* [Unlocking threat-hunting insights from high-volume network logs](https://hydrolix.io/blog/threat-hunting-insights/)
+These projects were successful. Let's focus on the first piece below, the one about log management. You can verify the success of this effort by searching online for ‘log management guide’ and seeing how well this piece has done in the search results. For me, now, in July of 2026, it shows up in the third result of the first page, and on the third page for the more general ‘log management’ search. Considering the competition in this space, this is fantastic. I predicted this piece would do well due to the time spent thinking through the aspects mentioned above, and it was cool to see it end up doing well. 
+
+The Hydrolix pieces I wrote:
+
 * [Log management: A detailed guide](https://hydrolix.io/blog/log-management-guide/)
+* [Unlocking threat-hunting insights from high-volume network logs](https://hydrolix.io/blog/threat-hunting-insights/)
 * [Best practices for monitoring CDN security](https://hydrolix.io/blog/cdn-security-monitoring-best-practices/)
 
 ### Spire Global
