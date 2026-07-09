@@ -58,7 +58,11 @@ Some testimonials for my technical writing work:
 > 
 > **- Tori Meyer**, IAM Product Manager at New Relic
 
-For more testimonials, see [my LinkedIn](https://www.linkedin.com/in/zelwood/details/recommendations).
+> "Zach modeled what excellent technical communication looks like... I would enthusiastically recommend Zach to any organization looking for a skilled communicator, thoughtful collaborator, and supportive mentor."
+> 
+> **- Rob Siebens**, Sr. Tech Writer at New Relic 
+
+For additional testimonials, and longer versions of some of the testimonials above, see [my LinkedIn](https://www.linkedin.com/in/zelwood/details/recommendations).
 
 ## Portfolio sections
 
