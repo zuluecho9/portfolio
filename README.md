@@ -14,17 +14,17 @@ This is a portfolio for Zachary Elwood's writing- and communications-related wor
 
 My career has focused on writing and communication but I think my main strengths are creative problem solving and intelligent project management. I figure out what success looks like for a project, and I work efficiently and creatively toward that goal. This explains my success in a wide range of communication-related endeavors. Some highlights from my career: 
 
-- I've held Senior, Lead, and other high-impact [technical writing](#tech-writing) roles at cutting-edge, fast-moving tech companies, including New Relic and Amazon (Ads API department). 
+- I've held Senior, Lead, and other high-impact [technical writing and documentation](#tech-writing) roles at cutting-edge, fast-moving tech companies, including New Relic and Amazon (Ads API department). 
 - I've created dozens of [content marketing](#marketing-and-pr) resources (white papers, case studies, blog posts, more) for tech companies (Datadog, Hydrolix, Spire Global, more).
+- I'm an amateur coder who has designed and written original [programs](#coding-and-scripting-experience).
 - As an instructional designer, I wrote, designed, and oversaw production of 100+ workforce training e-learning courses in industrial and manufacturing sectors.
 - I'm a former professional poker player whose books on poker tells have been translated into eight languages and sold 48K+ copies.
 - I host a psychology/behavior-focused podcast that gets 65K+ listens/views per month and has had 2.5M+ total listens/views. 
 - My independent investigative research has been [featured](#journalism-and-podcasting) in *The New York Times*, *The Washington Post*, *Buzzfeed*, and elsewhere. Investigative episodes of my podcast have received 100s of thousands of views/listens. 
 - I've had op-eds published in Newsweek, The Hill, and other outlets, and I've ghostwritten op-eds published in major outlets.
 - Early in my career, I was a producer/director for regional cable TV commercials in Savannah, Georgia, and for online commercial videos in Portland, Oregon. 
-- My [respected work](https://www.american-anger.com/reviews) on toxic political polarization led to me being headhunted by a non-profit working on that problem. For them, I wrote a weekly newsletter for a 150K+ subscriber list, wrote and reviewed social content for a team with 3M+ followers, and crafted guidelines and training for creating content on highly sensitive topics.
+- My [respected work](https://www.american-anger.com/reviews) on toxic political polarization led to me being headhunted by a non-profit working on that problem. For them, I wrote a weekly newsletter for a 150K+ subscriber list, wrote and reviewed social media content for a team with 3M+ followers, and crafted guidelines and training on how to create content on highly sensitive topics.
 - I've built a personal social media following of 80K+ across all channels. I've also worked closely with a social team (at the non-profit mentioned above) that built their following from 0 to 3M+ in 3 years.
-- I'm an amateur coder who has designed and written original [programs](#coding-and-scripting-experience).
 
 What ties these diverse endeavors together is my dedication to clear, accurate, and engaging communication, and intelligent project management. 
 
