@@ -98,11 +98,12 @@ For more about my video production experience, see [Journalism and podcasting](#
 
 I'm far from a professional coder but I have strong general knowledge of software development and deployment. My best language is Python, but I've documented and written code examples for many languages, application frameworks, and types of APIs (with most of that experience coming from my time at New Relic). AI/LLM tools have dramatically improved my ability to write scripts/code to solve specific technical challenges. 
 
-Coding projects include:
+My coding projects have included:
 * A [poker-footage-scanning Python tool](https://github.com/zuluecho9/Poker-Footage-Scanner), created to aid me in finding specific players and situations in hours of footage. Technologies include: Python, open-source computer-vision and video-processing libraries. 
 * A [video-surveillance-related coding project](http://www.linkedin.com/feed/update/urn:li:activity:7401999440531705856). Technologies include: Python, open-source video processing and computer-vision libraries. 
 * I once wrote an original Python/Django web-based application that used a MySQL database. (I will at some point get that code added to my repo here.)
-* Assorted small scripts to accomplish specific documentation/content tasks (e.g., a script to aid in bulk-moving docs folders/files).
+* Way back in 2000, to teach myself coding, I wrote [a simple QBASIC program](https://github.com/zuluecho9/poker-equity-calculator) to calculate equity (win/loss percentages) for two opposing poker hands.   
+* Assorted small scripts to accomplish specific content-creation/management tasks (e.g., a script to aid in bulk-moving documentation folders/files).
 
 AI/LLM-related work: 
 * I've been a near-daily user of AI/LLM tools since ChatGPT appeared on the scene, whether for research, aiding content creation, or code-related work/review.
